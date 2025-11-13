@@ -1,0 +1,11 @@
+{
+  "plugins": [
+    "@babel/plugin-transform-export-namespace-from",
+    "react-native-worklets/plugin"
+  ],
+  "presets": [
+    "@babel/preset-react",
+    "@babel/preset-typescript",
+    "babel-preset-expo"
+  ]
+}
